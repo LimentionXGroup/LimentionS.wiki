@@ -4,4 +4,4 @@
 
 ## Overview
 Using LimentionS is able to build web server easier!  
-If you want to use it read [README.md](https://github.com/LimentionXGroup/LimentionS/README.md)
+If you want to use it read [README.md](https://github.com/LimentionXGroup/LimentionS/blob/main/README.md)
